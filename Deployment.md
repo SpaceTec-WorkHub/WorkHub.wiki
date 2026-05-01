@@ -25,7 +25,4 @@
 | Base de datos | Integrada | Se utiliza para almacenar la información principal del sistema. |
 | Deployment público | Pendiente | La aplicación aún no se encuentra publicada en un servidor externo. |
 
-## Ejecución local del proyecto
-
-Para validar la solución, se ejecutan por separado el frontend y el backend.
 
