@@ -39,4 +39,4 @@
 | US-030 | Sistema cerrar sesión | Permite cerrar sesión del sistema | En progreso |
 
 # _**Diagrama Entidad Relacion**_
-https://lucid.app/lucidchart/e5bbe16b-af5b-42e9-9c4e-9f645791643e/edit?invitationId=inv_0b2c1465-9bdd-4999-b9e1-bb1a218438c2&page=0_0#
+[Diagrama Entidad Relación Reto.pdf](https://github.com/user-attachments/files/27288930/Diagrama.Entidad.Relacion.Reto.pdf)
