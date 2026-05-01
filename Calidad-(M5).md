@@ -23,11 +23,11 @@ Las pruebas fueron ejecutadas para validar los módulos principales del sistema.
 |---|---|---|---|---|---|---|---|
 | 01/05/2026 | Sprint 1 | TC-003 | Probar registro de administrador | Daniel | Admin registrado exitosamente | Aprobado | Sin errores. |
 | 01/05/2026 | Sprint 1 | TC-004 | Probar configuración de preferencias | Daniel | Preferencias guardadas correctamente | Aprobado | Sin errores. |
-| 01/05/2026 | Sprint 2 | TC-005 | Probar reserva de espacio | Daniel | Reserva creada exitosamente | Aprobado | Sin errores. |
-| 01/05/2026 | Sprint 2 | TC-006 | Probar editar/cancelar reserva | Daniel | Reserva editada o cancelada correctamente | Aprobado | Sin errores. |
-| 01/05/2026 | Sprint 2 | TC-007 | Probar generación de reportes | Daniel | Reporte generado correctamente | Aprobado | Sin errores. |
-| 01/05/2026 | Sprint 3 | TC-008 | Probar historial | Daniel | Historial mostrado correctamente | Aprobado | Sin errores. |
-| 01/05/2026 | Sprint 3 | TC-009 | Probar notificaciones | Daniel | Notificaciones recibidas correctamente | Aprobado | Sin errores. |
-| 01/05/2026 | Sprint 3 | TC-010 | Probar sistema de cerrado de sesión | Diego | Sesión cerrada correctamente | Aprobado | Sin errores. |
-| 01/05/2026 | Sprint 4 | TC-011 | Probar adaptabilidad a distintos dispositivos | Diego | El sistema se adaptó correctamente a los dispositivos probados | Aprobado | Sin errores. |
-| 01/05/2026 | Sprint 4 | TC-012 | Probar acceso a reportes | Mauricio | Reporte mostrado correctamente según permisos del usuario | Aprobado | Sin errores. |
+| 01/05/2026 | Sprint 1 | TC-005 | Probar reserva de espacio | Daniel | Reserva creada exitosamente | Aprobado | Sin errores. |
+| 01/05/2026 | Sprint 1 | TC-006 | Probar editar/cancelar reserva | Daniel | Reserva editada o cancelada correctamente | Aprobado | Sin errores. |
+| 01/05/2026 | Sprint 1 | TC-007 | Probar generación de reportes | Daniel | Reporte generado correctamente | Aprobado | Sin errores. |
+| 01/05/2026 | Sprint 2 | TC-008 | Probar historial | Daniel | Historial mostrado correctamente | Aprobado | Sin errores. |
+| 01/05/2026 | Sprint 2 | TC-009 | Probar notificaciones | Daniel | Notificaciones recibidas correctamente | Aprobado | Sin errores. |
+| 01/05/2026 | Sprint 2 | TC-010 | Probar sistema de cerrado de sesión | Diego | Sesión cerrada correctamente | Aprobado | Sin errores. |
+| 01/05/2026 | Sprint 2 | TC-011 | Probar adaptabilidad a distintos dispositivos | Diego | El sistema se adaptó correctamente a los dispositivos probados | Aprobado | Sin errores. |
+| 01/05/2026 | Sprint 2 | TC-012 | Probar acceso a reportes | Mauricio | Reporte mostrado correctamente según permisos del usuario | Aprobado | Sin errores. |
