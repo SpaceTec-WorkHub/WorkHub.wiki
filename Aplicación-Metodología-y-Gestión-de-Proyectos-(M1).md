@@ -38,7 +38,8 @@ La línea gris es lo ideal, lo azul es nuestra tendencia, lo verde es nuestra ca
 -En el capacity se muestran las tareas desplegadas de cada integrante, y se puede ver al área de responsabilidad de cada integrante.
 
 1.7 Duración del sprint (Fecha Inicio / Fin)
-<img width="670" height="114" alt="image" src="https://github.com/user-attachments/assets/ff6ece90-9ecb-4f28-80dd-99aa05b094be" /
+
+<img width="670" height="114" alt="image" src="https://github.com/user-attachments/assets/ff6ece90-9ecb-4f28-80dd-99aa05b094be" />
 
 2. Daily
 
