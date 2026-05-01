@@ -33,5 +33,5 @@ Las pruebas fueron ejecutadas para validar los módulos principales del sistema.
 | 22/04/2026 | Sprint 2 | TC-011 | Probar adaptabilidad a distintos dispositivos | Diego | El sistema se adaptó correctamente a los dispositivos probados | Aprobado | Sin errores. |
 | 24/04/2026 | Sprint 2 | TC-012 | Probar acceso a reportes | Mauricio | Reporte mostrado correctamente según permisos del usuario | Aprobado | Sin errores. |
 | 25/04/2026 | Sprint 2 | TC-013 | Probar acceso a reportes | Diego | Reporte mostrado correctamente según permisos del usuario | Aprobado | Sin errores. |
-| 26/04/2026 | Sprint 2 | TC-014 | Probar inicio de sesión con credenciales incorrectas | Diego | El sistema rechazó las credenciales incorrectas | Aprobado | Validación de autenticación correcta. |
+| 26/04/2026 | Sprint 2 | TC-014 | Probar inicio de sesión con credenciales incorrectas | Diego | El sistema rechazó las credenciales incorrectas | Aprobado | Sin errores. |
 
