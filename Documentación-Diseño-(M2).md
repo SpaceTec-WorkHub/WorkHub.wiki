@@ -14,7 +14,7 @@
 | US-005 | Reserva de espacio | Permite a los usuarios reservar espacios disponibles | Completada |
 | US-006 | Editar/Cancelar reserva | Permite modificar o cancelar reservaciones | Completada |
 | US-007 | Historial de reservaciones | Permite consultar reservaciones pasadas | No hecha |
-| US-008 | Notificaciones | Permite recibir alertas del sistema | No hecha |
+| US-008 | Notificaciones | Permite recibir alertas del sistema | Completada |
 | US-009 | Check-in de reservación | Permite registrar la llegada del usuario | Completada |
 | US-010 | Editar reserva | Permite modificar una reservación existente | Completada |
 | US-011 | Check-out de reservación | Permite registrar la salida del usuario | Completada |
