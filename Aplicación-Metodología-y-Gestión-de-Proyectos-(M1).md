@@ -15,7 +15,8 @@
  
 <img width="975" height="458" alt="image" src="https://github.com/user-attachments/assets/ad9af3d9-29a8-4075-ae6f-0625985e6f9a" />
 
-	-El objetivo principal del sprint es asegurarnos de que este objetivo se cumpla y esté conforme lo definido con las tareas a realizar del sprint.
+-El objetivo principal del sprint es asegurarnos de que este objetivo se cumpla y esté conforme lo definido con las tareas a realizar del sprint.
+
 1.3 Evidencia estimación de las HUs del Sprint 1
 <img width="975" height="525" alt="image" src="https://github.com/user-attachments/assets/05965f4d-fd0c-434a-bd15-9ced6ed43ee5" />
 
