@@ -1,7 +1,4 @@
 # Diseño de pruebas (Documento de pruebas) de los Sprints terminados al momento
-# Bitácora de ejecución de pruebas (Bitácora) de los Sprints terminados al moment
-
-## Diseño de pruebas
 
 A continuación se presentan los casos de prueba diseñados y ejecutados para validar las funcionalidades principales de WorkHub. Las pruebas se enfocan en verificar el registro de administrador, configuración de preferencias, reservación de espacios, cancelación o edición de reservas, generación de reportes, historial, notificaciones, cierre de sesión, adaptabilidad a dispositivos y acceso a reportes según el rol del usuario.
 
@@ -18,7 +15,7 @@ A continuación se presentan los casos de prueba diseñados y ejecutados para va
 | US-011 | Como usuario quiero poder utilizar mi iPad y celular con el sistema. | Usuario es capaz de ver la misma información en formato legible y entendible desde distintos dispositivos. | TC-011 | Probar adaptabilidad a distintos dispositivos | Alta | Validar adaptabilidad en distintos dispositivos | Usuario con sesión activa | Iniciar sesión con dos dispositivos diferentes | Adaptabilidad a distintos dispositivos | El sistema se adapta al dispositivo que el usuario utiliza | Diego | El sistema se adaptó correctamente a los dispositivos probados | Aprobado | Equipo WorkHub | Sí |
 | US-012 | Como usuario, quiero poder acceder a reportes. | El usuario puede acceder únicamente a los reportes permitidos según su rol. El sistema debe filtrar los reportes por fecha o por tipo. | TC-012 | Probar acceso a reportes | Alta | Validar acceso a reportes según rol | Usuario logueado con permisos para ver reportes | Ir al módulo de reportes. Seleccionar rango de fechas. Generar reporte | Reporte mostrado correctamente según permisos del usuario | Reporte visible y descargable | Mauricio | Reporte mostrado correctamente según permisos del usuario | Aprobado | Equipo WorkHub | Sí |
 
-## Bitácora de ejecución de pruebas
+# Bitácora de ejecución de pruebas de los Sprints terminados al momento
 
 Las pruebas fueron ejecutadas para validar los módulos principales del sistema. Todas las pruebas tuvieron resultado exitoso, ya que las funcionalidades respondieron conforme al resultado esperado.
 
