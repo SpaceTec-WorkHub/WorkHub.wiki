@@ -1,8 +1,7 @@
 
 ## Arquitectura de la solución
 
-El proyecto WorkHub es una aplicación frontend desarrollada con Vite y React. El proceso de despliegue consiste en compilar la aplicación y generar archivos estáticos optimizados que pueden ser alojados en un servicio web.
-
+El sistema WorkHub está compuesto por dos partes principales: un frontend desarrollado con Vite y React, y un backend construido con NestJS. El despliegue consiste en construir ambos proyectos, configurar la comunicación entre ellos y desplegarlos en un entorno de producción junto con una base de datos.
 
 | Componente | Descripción |
 |---|---|
