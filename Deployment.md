@@ -1,10 +1,3 @@
-## Solución implantada al momento
-
-Actualmente, WorkHub se encuentra implantado parcialmente en un ambiente local de desarrollo. La solución todavía no está desplegada en un ambiente productivo público, pero ya cuenta con una estructura funcional dividida en frontend y backend.
-
-El frontend corresponde a la interfaz visual del sistema, mientras que el backend se encarga de manejar la lógica principal, la autenticación, los usuarios, las reservaciones y la comunicación con la base de datos.
-
-El avance de las historias de usuario se encuentra documentado en la sección **Documentación Diseño (M2)**, por lo que en este apartado solo se describe el estado actual de implantación de la solución.
 
 ## Arquitectura de la solución
 
@@ -36,9 +29,3 @@ El avance de las historias de usuario se encuentra documentado en la sección **
 
 Para validar la solución, se ejecutan por separado el frontend y el backend.
 
-### Backend
-
-```bash
-cd backend
-npm install
-npm run start:dev
