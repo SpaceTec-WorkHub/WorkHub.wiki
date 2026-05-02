@@ -25,6 +25,6 @@ El sistema WorkHub está compuesto por dos partes principales: un frontend desar
 | Frontend | Implementado parcialmente | Ya cuenta con pantallas principales para el uso del sistema. |
 | Backend | Implementado parcialmente | Ya cuenta con módulos principales para usuarios, autenticación y reservaciones. |
 | Base de datos | Integrada | Se utiliza para almacenar la información principal del sistema. |
-| Deployment público | Pendiente | La aplicación aún no se encuentra publicada en un servidor externo. |
+| Deployment público | Implementado| La aplicación ya se encuentra publicada en un servidor externo. |
 
 
