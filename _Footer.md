@@ -8,3 +8,5 @@ Actualmente, el sistema ya cuenta con funcionalidades clave operativas, como el 
 
 Liga: https://work-hub-theta.vercel.app/  
 Credenciales de usuario de administrador: demo@workhub.local password: WorkHub123!
+
+Nota: Como servicio de back-end está alojado en una plataforma gratuita, por lo que puede entrar en estado de reposo cuando no se utiliza; esto provoca que el primer acceso tarde más de lo normal (aproximadamente mas 50 segundos) y, en algunos casos, sea necesario intentar iniciar sesión una segunda vez.
