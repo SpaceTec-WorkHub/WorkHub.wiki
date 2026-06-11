@@ -28,8 +28,8 @@ El sistema WorkHub está compuesto por dos partes principales: un frontend desar
 | Elemento | Estado | Descripción |
 |---|---|---|
 | Ambiente local | Implementado | La solución puede ejecutarse localmente para realizar pruebas y validar funcionalidades. |
-| Frontend | Implementado totalmente| Ya cuenta con pantallas principales para el uso del sistema. |
-| Backend | Implementado totalmente | Ya cuenta con módulos principales para usuarios, autenticación y reservaciones. |
+| Frontend | Implementado totalmente| Ya cuenta con todas las pantallas para el uso del sistema completamente funcional. |
+| Backend | Implementado totalmente | Tiene módulos principales para usuarios, autenticación y reservaciones, carpool, IA, check-in/check-out. Abarcando la lógica completa de negocio |
 | Base de datos | Integrada | Se utiliza para almacenar la información principal del sistema. |
 | Deployment público | Implementado 100% funcional| La aplicación ya se encuentra publicada en un servidor externo. |
 
