@@ -8,7 +8,13 @@ El sistema WorkHub está compuesto por dos partes principales: un frontend desar
 | Frontend | Interfaz de usuario de WorkHub. Permite navegar por las pantallas principales del sistema. |
 | Backend | API encargada de procesar la lógica del sistema y responder a las solicitudes del frontend. |
 | Base de datos | Almacena la información de usuarios, roles, reservaciones, espacios y eventos. |
+| Servicio Correo | API Resend para el envío de notificaciones por correo electrónico. |
+| Servicio IA | API de Gemini para implementación de chatbot agente y recomendaciones |
+| MCP Server | Le da contexto de nuestra aplicación con la BD al modelo de IA de Gemini para reocmendaciones y agente |
 | Comunicación | El frontend se comunica con el backend mediante solicitudes HTTP/API. |
+
+<img width="951" height="532" alt="image" src="https://github.com/user-attachments/assets/22a25322-0a5b-4ba6-b7cf-f991f4329f13" />
+
 
 ## Repositorios utilizados
 
