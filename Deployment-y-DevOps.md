@@ -37,4 +37,5 @@ El sistema WorkHub está compuesto por dos partes principales: un frontend desar
 
 <img width="783" height="276" alt="image" src="https://github.com/user-attachments/assets/4b6586bc-08ff-49ba-bae8-c2c3a9f8fbdc" />
 
+<img width="796" height="335" alt="image" src="https://github.com/user-attachments/assets/ff17986c-e706-4f36-bea3-1ddcf64be7e8" />
 
