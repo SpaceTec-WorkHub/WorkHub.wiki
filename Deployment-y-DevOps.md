@@ -33,4 +33,8 @@ El sistema WorkHub está compuesto por dos partes principales: un frontend desar
 | Base de datos | Integrada | Se utiliza para almacenar la información principal del sistema. |
 | Deployment público | Implementado 100% funcional| La aplicación ya se encuentra publicada en un servidor externo. |
 
+## CI/CD con github Actions:
+
+<img width="783" height="276" alt="image" src="https://github.com/user-attachments/assets/4b6586bc-08ff-49ba-bae8-c2c3a9f8fbdc" />
+
 
